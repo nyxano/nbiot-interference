@@ -1,0 +1,20 @@
+# STM32CubeIDE
+Debug/
+Release/
+.metadata/
+*.launch
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# MATLAB
+*.asv
+*.autosave
+slprj/
+
+# Dane pomiarowe i logi (moga zawierac identyfikatory komorki / IMEI)
+*.log
+Logs_*.csv
